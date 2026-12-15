@@ -37,6 +37,28 @@ export type Project = {
 // Projects marked private have no public repo, so no links are shown.
 export const projects: Project[] = [
   {
+    slug: "ai-agent-harness",
+    title: "AI Agent Harness",
+    year: "2026",
+    description:
+      "A Python agent harness that connects a local language model to workspace tools and evaluates multi-step tool use.",
+    role: "Solo developer",
+    tech: ["Python", "OpenAI API", "Ollama", "Pydantic", "MCP"],
+    github: "https://github.com/Jynx-xox/agent-harness",
+    overview:
+      "A Python project exploring how a local language model can operate as an agent by selecting tools, reading tool results, and continuing until it produces a final answer.",
+    problem:
+      "A chat model that only generates text cannot inspect or modify information on a user's behalf. The project investigates the missing control layer needed to turn model responses into a repeatable agent loop.",
+    built:
+      "The repository progresses through increasingly capable assistants: a basic local-model chat client, an assistant that can call one workspace tool, and an agent loop that executes tools repeatedly until the model finishes. The implemented tools support listing files, reading files, and writing files inside a workspace directory.",
+    decisions:
+      "The project uses an OpenAI-compatible local endpoint with Ollama so the agent can run without relying on a hosted model. Tool behavior is implemented as ordinary Python functions, with JSON function schemas describing those tools to the model.",
+    challenges:
+      "The main challenge was keeping model-generated tool calls connected to valid application behavior. Arguments must be parsed and validated, tool failures need to remain visible to the model, and the loop must stop cleanly when no further tool call is requested.",
+    learned:
+      "The project made the core structure of an agent concrete: a conversation, a set of callable tools, a tool-execution boundary, and a loop that sends results back to the model. It also provided experience with local model integration and the practical difference between a chat demo and an agent that can act.",
+  },
+  {
     slug: "wardrobe-tracker",
     title: "Wardrobe & Outfit Tracker",
     year: "2025",
