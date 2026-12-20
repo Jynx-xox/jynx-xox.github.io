@@ -45,6 +45,7 @@ export const projects: Project[] = [
     role: "Full-stack developer",
     tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Leaflet"],
     github: "https://github.com/Jynx-xox/triply",
+    live: "https://triply-beta-jet.vercel.app/",
     overview:
       "Triply gives friends and families a shared plan for each day of a trip. Travelers can check the schedule on a map, link bookings to activities, and download a read-only summary before they leave.",
     problem:
