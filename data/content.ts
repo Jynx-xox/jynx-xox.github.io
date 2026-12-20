@@ -37,6 +37,28 @@ export type Project = {
 // Projects marked private have no public repo, so no links are shown.
 export const projects: Project[] = [
   {
+    slug: "triply",
+    title: "Triply",
+    year: "2026",
+    description:
+      "A group travel planner for building shared itineraries, tracking flight and hotel prices, and splitting expenses across currencies.",
+    role: "Full-stack developer",
+    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Leaflet"],
+    github: "https://github.com/Jynx-xox/triply",
+    overview:
+      "Triply gives friends and families a shared plan for each day of a trip. Travelers can check the schedule on a map, link bookings to activities, and download a read-only summary before they leave.",
+    problem:
+      "When plans change in a group chat, it’s easy to lose track of the latest schedule. A traveler might need to check a meeting time without cell service or figure out who covered a hotel bill in another currency.",
+    built:
+      "Travelers can rearrange activities, spot scheduling conflicts, and switch between timeline and calendar views. They can also set price alerts for flights and stays, split bills, and record repayments.",
+    decisions:
+      "Trip owners can invite people as viewers or editors. PostgreSQL checks membership and revision numbers on updates. For offline access, Triply saves only the summaries a traveler chooses to download in IndexedDB.",
+    challenges:
+      "Two people can start editing the same itinerary before either sees the other’s changes. Revision checks catch outdated edits before they overwrite a newer plan.",
+    learned:
+      "A read-only offline plan kept the most important travel-day details available without introducing a second set of edits to reconcile when the device reconnects.",
+  },
+  {
     slug: "ai-agent-harness",
     title: "AI Agent Harness",
     year: "2026",
